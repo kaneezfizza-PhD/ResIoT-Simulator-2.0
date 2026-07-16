@@ -255,14 +255,7 @@ Researchers can easily extend the simulator by
 
 If you use this simulator in your research, please cite:
 
-```bibtex
-@article{fizza2026resiot,
-  title={ResIoT: An Agentic AI-Empowered Multi-Agent Framework for End-to-End IoT Resilience},
-  author={Fizza, Kaneez and others},
-  journal={IEEE Internet Computing},
-  year={2026}
-}
-```
+will be available soon.
 
 ---
 
