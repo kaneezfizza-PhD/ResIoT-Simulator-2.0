@@ -1,0 +1,11 @@
+Timestamp,DeviceID,Fault
+2026-07-01 10:00:00,Sensor_01,SensorDrift
+2026-07-01 10:05:00,Sensor_02,SensorNoise
+2026-07-01 10:10:00,Sensor_03,MissingData
+2026-07-01 10:15:00,Gateway_01,CommunicationLoss
+2026-07-01 10:20:00,Gateway_02,PacketDelay
+2026-07-01 10:25:00,Gateway_03,GatewayFailure
+2026-07-01 10:30:00,Analytics_01,AnalyticsFailure
+2026-07-01 10:35:00,Analytics_02,ModelDrift
+2026-07-01 10:40:00,Network_01,InformationDelay
+2026-07-01 10:45:00,Actuator_01,ActuatorFailure

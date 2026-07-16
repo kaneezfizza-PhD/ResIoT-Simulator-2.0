@@ -1,0 +1,30 @@
+# Python
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+
+.venv/
+venv/
+
+# PyCharm
+
+.idea/
+
+# macOS
+
+.DS_Store
+
+# Output Files
+
+outputs/
+
+# Python cache
+
+.pytest_cache/
+
+# Logs
+
+*.log
